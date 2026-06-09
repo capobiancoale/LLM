@@ -1,0 +1,18 @@
+# --- Core LLM / agent stack ---
+langgraph>=0.2.0
+langchain-core>=0.3.0
+langchain-google-genai>=2.0.0
+langchain-text-splitters>=0.3.0
+
+# --- Vector store ---
+langchain-chroma>=0.1.4
+chromadb>=0.5.0
+
+# --- Web scraping (knowledge base ingestion) ---
+aiohttp>=3.9.0
+beautifulsoup4>=4.12.0
+
+# --- Config & evaluation ---
+python-dotenv>=1.0.0
+pandas>=2.0.0          # tabulating evaluation results
+tabulate>=0.9.0        # pretty-printing result tables

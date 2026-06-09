@@ -1,0 +1,20 @@
+{
+  "_README": "Gold set for retrieval evaluation. Each item maps a natural-language question to the WikiVoyage page slug(s) that contain the answer. 'relevant_sources' are the slugs from src/config.py DESTINATIONS. THIS IS THE GROUP'S INTELLECTUAL WORK: review every label, add questions, and make sure the mapping reflects where the answer actually lives in the corpus. The starter items below are a scaffold to be verified and expanded (aim for >= 25 questions for a credible evaluation).",
+  "questions": [
+    { "id": 1,  "question": "Where is the Valley of the Temples located?", "relevant_sources": ["Agrigento"] },
+    { "id": 2,  "question": "What can I see at the ancient Greek theatre in Taormina?", "relevant_sources": ["Taormina"] },
+    { "id": 3,  "question": "Tell me about the markets in Palermo.", "relevant_sources": ["Palermo"] },
+    { "id": 4,  "question": "How do I get to the Egadi Islands from Trapani?", "relevant_sources": ["Trapani"] },
+    { "id": 5,  "question": "What is there to do on the island of Ortigia?", "relevant_sources": ["Syracuse_(Italy)"] },
+    { "id": 6,  "question": "Which city sits at the foot of Mount Etna?", "relevant_sources": ["Catania", "Sicily"] },
+    { "id": 7,  "question": "Tell me about the Norman cathedral in Cefalu.", "relevant_sources": ["Cefalu"] },
+    { "id": 8,  "question": "What is the best way to travel around Sicily?", "relevant_sources": ["Sicily"] },
+    { "id": 9,  "question": "What traditional street food should I try in Palermo?", "relevant_sources": ["Palermo"] },
+    { "id": 10, "question": "Are there good beaches near Cefalu?", "relevant_sources": ["Cefalu"] },
+    { "id": 11, "question": "What baroque architecture can I see in Catania?", "relevant_sources": ["Catania"] },
+    { "id": 12, "question": "What is the climate like in Sicily and when should I visit?", "relevant_sources": ["Sicily"] },
+    { "id": 13, "question": "Tell me about the salt pans near Trapani.", "relevant_sources": ["Trapani"] },
+    { "id": 14, "question": "What Greek ruins can I visit in Syracuse?", "relevant_sources": ["Syracuse_(Italy)"] },
+    { "id": 15, "question": "How do I reach Taormina by train or bus?", "relevant_sources": ["Taormina"] }
+  ]
+}
